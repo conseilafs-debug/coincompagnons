@@ -38,7 +38,7 @@ ${noindex ? '<meta name="robots" content="noindex, follow">' : '<meta name="robo
 <meta property="og:image" content="${abs('/assets/og-image.png')}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1f5f5b">
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+${path === '/' ? '<meta name="google-site-verification" content="8Eum5sM8CKG_pU2vkQdgZWC1FIMhZrVIEEI3VE8otf8" />\n' : ''}<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/style.css">
 ${ld.map((o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`).join('\n')}
 </head>
